@@ -1,0 +1,648 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Malva+ | Coleção Essência Verão</title>
+  <meta name="description" content="Vestidos, camisas e calças de linho, algodão e seda para o calor. Essa é a Essência Verão da Malva+, com 10% off na primeira compra.">
+  <meta name="theme-color" content="#FFFFFF">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23333'/%3E%3Cpath d='M16 10v12M10 16h12' stroke='%23fff' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="header" data-header>
+    <div class="page header__inner">
+      <button class="icon-btn header__burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-mobile">
+        <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 8h16M4 16h16"/></svg>
+      </button>
+      <button class="icon-btn header__search header__search--mobile" type="button" aria-label="Buscar">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+      </button>
+
+      <a class="logo" href="#">Malva+</a>
+
+      <nav class="header__menu" aria-label="Principal">
+        <ul>
+          <li><a href="#colecao">Coleção</a></li>
+          <li><a href="#lookbook">Lookbook</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#clube">Clube</a></li>
+        </ul>
+      </nav>
+
+      <button class="icon-btn header__search header__search--desktop" type="button" aria-label="Buscar">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></svg>
+      </button>
+      <a class="icon-btn" href="#" aria-label="Minha conta">
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8.2" r="3.7"/><path d="M4.8 20c.6-3.7 3.5-6 7.2-6s6.6 2.3 7.2 6z"/></svg>
+      </a>
+      <button class="icon-btn header__bag" type="button" aria-label="Sacola, vazia" data-bag>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M4.6 8.5h14.8l-.9 10.2a2 2 0 0 1-2 1.8H7.5a2 2 0 0 1-2-1.8z"/><path d="M8.8 8.5V7.2a3.2 3.2 0 0 1 6.4 0v1.3"/></svg>
+        <span class="bag-count" aria-hidden="true" hidden>0</span>
+      </button>
+    </div>
+
+    <div class="drawer-backdrop" data-drawer-close></div>
+    <nav class="drawer" id="menu-mobile" aria-label="Menu">
+      <div class="drawer__top">
+        <span class="logo">Malva+</span>
+        <button class="icon-btn" type="button" aria-label="Fechar menu" data-drawer-close>
+          <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <ul>
+        <li><a href="#colecao">Coleção</a></li>
+        <li><a href="#lookbook">Lookbook</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#clube">Clube Malva+</a></li>
+      </ul>
+      <a class="drawer__account" href="#">Entrar na minha conta</a>
+    </nav>
+  </header>
+
+  <p class="sr-only" id="bag-status" aria-live="polite"></p>
+
+  <main id="conteudo" tabindex="-1">
+
+    <section class="hero" aria-labelledby="hero-title">
+      <picture>
+        <source media="(max-width: 699px)"
+          srcset="https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=750&h=560&q=72 750w,
+                  https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=1100&h=820&q=72 1100w"
+          sizes="100vw">
+        <img class="hero__img"
+          src="https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=1600&h=660&q=75"
+          srcset="https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=1280&h=528&q=75 1280w,
+                  https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=1600&h=660&q=75 1600w,
+                  https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?auto=format&fit=crop&w=2400&h=990&q=72 2400w"
+          sizes="100vw"
+          alt="Modelo de vestido vermelho de poá segurando a saia, num campo de capim seco"
+          width="1600" height="660" fetchpriority="high">
+      </picture>
+      <div class="hero__content">
+        <h1 class="hero__title" id="hero-title">Essência Verão</h1>
+        <a class="btn btn--on-image" href="#colecao">Ver a coleção</a>
+      </div>
+    </section>
+
+    <section class="section" id="colecao" aria-labelledby="shop-title">
+      <div class="page">
+        <div class="section-head">
+          <h2 class="h2" id="shop-title">O que chegou para o verão</h2>
+          <a class="text-link" href="#">Ver todas as peças</a>
+        </div>
+
+        <div class="grid">
+
+          <article class="card reveal">
+            <div class="card__media">
+              <a class="card__photo" href="#" tabindex="-1" aria-hidden="true">
+                <img class="card__img"
+                  src="https://images.unsplash.com/photo-1596783074918-c84cb06531ca?auto=format&fit=crop&w=600&h=750&q=75"
+                  srcset="https://images.unsplash.com/photo-1596783074918-c84cb06531ca?auto=format&fit=crop&w=400&h=500&q=75 400w,
+                          https://images.unsplash.com/photo-1596783074918-c84cb06531ca?auto=format&fit=crop&w=600&h=750&q=75 600w,
+                          https://images.unsplash.com/photo-1596783074918-c84cb06531ca?auto=format&fit=crop&w=900&h=1125&q=75 900w"
+                  sizes="(min-width: 990px) 24vw, 48vw" alt="" width="600" height="750" loading="lazy">
+                <img class="card__img card__img--alt"
+                  src="https://images.unsplash.com/photo-1596783074918-c84cb06531ca?auto=format&fit=crop&w=600&h=750&crop=focalpoint&fp-x=.6&fp-y=.5&fp-z=1.8&q=75"
+                  alt="" width="600" height="750" loading="lazy">
+              </a>
+              <button class="quick-add" type="button">
+                <svg class="quick-add__plus" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                <svg class="quick-add__check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span class="quick-add__label">Adicionar</span><span class="sr-only"> Vestido Longo Coral à sacola</span>
+              </button>
+            </div>
+            <h3 class="card__title"><a href="#">Vestido Longo Coral</a></h3>
+            <p class="card__price">R$ 429,90</p>
+            <div class="swatches" role="group" aria-label="Cor do Vestido Longo Coral">
+              <button class="swatch" type="button" style="--swatch:#E58F7B" aria-label="Coral" aria-pressed="true"></button>
+              <button class="swatch" type="button" style="--swatch:#D9CBB5" aria-label="Areia" aria-pressed="false"></button>
+              <button class="swatch" type="button" style="--swatch:#2B2B2B" aria-label="Preto" aria-pressed="false"></button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <a class="card__photo" href="#" tabindex="-1" aria-hidden="true">
+                <img class="card__img"
+                  src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=600&h=750&q=75"
+                  srcset="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=400&h=500&q=75 400w,
+                          https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=600&h=750&q=75 600w,
+                          https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=900&h=1125&q=75 900w"
+                  sizes="(min-width: 990px) 24vw, 48vw" alt="" width="600" height="750" loading="lazy">
+                <img class="card__img card__img--alt"
+                  src="https://images.unsplash.com/photo-1541101767792-f9b2b1c4f127?auto=format&fit=crop&w=600&h=750&q=75"
+                  alt="" width="600" height="750" loading="lazy">
+              </a>
+              <button class="quick-add" type="button">
+                <svg class="quick-add__plus" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                <svg class="quick-add__check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span class="quick-add__label">Adicionar</span><span class="sr-only"> Camisa de Linho Off-White à sacola</span>
+              </button>
+            </div>
+            <h3 class="card__title"><a href="#">Camisa de Linho Off&#8209;White</a></h3>
+            <p class="card__price">R$ 289,90</p>
+            <div class="swatches" role="group" aria-label="Cor da Camisa de Linho Off-White">
+              <button class="swatch" type="button" style="--swatch:#F4F0E8" aria-label="Off-white" aria-pressed="true"></button>
+              <button class="swatch" type="button" style="--swatch:#D9CBB5" aria-label="Areia" aria-pressed="false"></button>
+              <button class="swatch" type="button" style="--swatch:#5F6B4E" aria-label="Oliva" aria-pressed="false"></button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <a class="card__photo" href="#" tabindex="-1" aria-hidden="true">
+                <img class="card__img"
+                  src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=600&h=750&q=75"
+                  srcset="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=400&h=500&q=75 400w,
+                          https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=600&h=750&q=75 600w,
+                          https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=900&h=1125&q=75 900w"
+                  sizes="(min-width: 990px) 24vw, 48vw" alt="" width="600" height="750" loading="lazy">
+                <img class="card__img card__img--alt"
+                  src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=600&h=750&crop=focalpoint&fp-x=.5&fp-y=.3&fp-z=2&q=75"
+                  alt="" width="600" height="750" loading="lazy">
+              </a>
+              <button class="quick-add" type="button">
+                <svg class="quick-add__plus" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                <svg class="quick-add__check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span class="quick-add__label">Adicionar</span><span class="sr-only"> Calça Clochard Rosé à sacola</span>
+              </button>
+            </div>
+            <h3 class="card__title"><a href="#">Calça Clochard Rosé</a></h3>
+            <p class="card__price">R$ 319,90</p>
+            <div class="swatches" role="group" aria-label="Cor da Calça Clochard Rosé">
+              <button class="swatch" type="button" style="--swatch:#D9A08E" aria-label="Rosé" aria-pressed="true"></button>
+              <button class="swatch" type="button" style="--swatch:#D9CBB5" aria-label="Areia" aria-pressed="false"></button>
+              <button class="swatch" type="button" style="--swatch:#2E2C2A" aria-label="Carvão" aria-pressed="false"></button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <a class="card__photo" href="#" tabindex="-1" aria-hidden="true">
+                <img class="card__img"
+                  src="https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&fit=crop&w=600&h=750&q=75"
+                  srcset="https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&fit=crop&w=400&h=500&q=75 400w,
+                          https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&fit=crop&w=600&h=750&q=75 600w,
+                          https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&fit=crop&w=900&h=1125&q=75 900w"
+                  sizes="(min-width: 990px) 24vw, 48vw" alt="" width="600" height="750" loading="lazy">
+                <img class="card__img card__img--alt"
+                  src="https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&fit=crop&w=600&h=750&crop=focalpoint&fp-x=.5&fp-y=.55&fp-z=1.9&q=75"
+                  alt="" width="600" height="750" loading="lazy">
+              </a>
+              <button class="quick-add" type="button">
+                <svg class="quick-add__plus" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                <svg class="quick-add__check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span class="quick-add__label">Adicionar</span><span class="sr-only"> Blazer de Alfaiataria Cru à sacola</span>
+              </button>
+            </div>
+            <h3 class="card__title"><a href="#">Blazer de Alfaiataria Cru</a></h3>
+            <p class="card__price">R$ 549,90</p>
+            <div class="swatches" role="group" aria-label="Cor do Blazer de Alfaiataria Cru">
+              <button class="swatch" type="button" style="--swatch:#EFE8DA" aria-label="Cru" aria-pressed="true"></button>
+              <button class="swatch" type="button" style="--swatch:#B07D55" aria-label="Caramelo" aria-pressed="false"></button>
+              <button class="swatch" type="button" style="--swatch:#2E2C2A" aria-label="Carvão" aria-pressed="false"></button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <a class="card__photo" href="#" tabindex="-1" aria-hidden="true">
+                <img class="card__img"
+                  src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=600&h=750&q=75"
+                  srcset="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=400&h=500&q=75 400w,
+                          https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=600&h=750&q=75 600w,
+                          https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=900&h=1125&q=75 900w"
+                  sizes="(min-width: 990px) 24vw, 48vw" alt="" width="600" height="750" loading="lazy">
+                <img class="card__img card__img--alt"
+                  src="https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=600&h=750&crop=focalpoint&fp-x=.5&fp-y=.4&fp-z=1.8&q=75"
+                  alt="" width="600" height="750" loading="lazy">
+              </a>
+              <button class="quick-add" type="button">
+                <svg class="quick-add__plus" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                <svg class="quick-add__check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span class="quick-add__label">Adicionar</span><span class="sr-only"> Vestido Chemise Jeans à sacola</span>
+              </button>
+            </div>
+            <h3 class="card__title"><a href="#">Vestido Chemise Jeans</a></h3>
+            <p class="card__price">R$ 339,90</p>
+            <div class="swatches" role="group" aria-label="Cor do Vestido Chemise Jeans">
+              <button class="swatch" type="button" style="--swatch:#8FA8C8" aria-label="Jeans claro" aria-pressed="true"></button>
+              <button class="swatch" type="button" style="--swatch:#3E5578" aria-label="Jeans escuro" aria-pressed="false"></button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <a class="card__photo" href="#" tabindex="-1" aria-hidden="true">
+                <img class="card__img"
+                  src="https://images.unsplash.com/photo-1618932260643-eee4a2f652a6?auto=format&fit=crop&w=600&h=750&q=75"
+                  srcset="https://images.unsplash.com/photo-1618932260643-eee4a2f652a6?auto=format&fit=crop&w=400&h=500&q=75 400w,
+                          https://images.unsplash.com/photo-1618932260643-eee4a2f652a6?auto=format&fit=crop&w=600&h=750&q=75 600w,
+                          https://images.unsplash.com/photo-1618932260643-eee4a2f652a6?auto=format&fit=crop&w=900&h=1125&q=75 900w"
+                  sizes="(min-width: 990px) 24vw, 48vw" alt="" width="600" height="750" loading="lazy">
+                <img class="card__img card__img--alt"
+                  src="https://images.unsplash.com/photo-1618932260643-eee4a2f652a6?auto=format&fit=crop&w=600&h=750&crop=focalpoint&fp-x=.5&fp-y=.45&fp-z=2.2&q=75"
+                  alt="" width="600" height="750" loading="lazy">
+              </a>
+              <button class="quick-add" type="button">
+                <svg class="quick-add__plus" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                <svg class="quick-add__check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span class="quick-add__label">Adicionar</span><span class="sr-only"> Macaquinho com Cinto Oliva à sacola</span>
+              </button>
+            </div>
+            <h3 class="card__title"><a href="#">Macaquinho com Cinto Oliva</a></h3>
+            <p class="card__price">R$ 359,90</p>
+            <div class="swatches" role="group" aria-label="Cor do Macaquinho com Cinto Oliva">
+              <button class="swatch" type="button" style="--swatch:#4B5240" aria-label="Oliva" aria-pressed="true"></button>
+              <button class="swatch" type="button" style="--swatch:#B85D43" aria-label="Terracota" aria-pressed="false"></button>
+              <button class="swatch" type="button" style="--swatch:#EDE6D8" aria-label="Cru" aria-pressed="false"></button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <a class="card__photo" href="#" tabindex="-1" aria-hidden="true">
+                <img class="card__img"
+                  src="https://images.unsplash.com/photo-1605763240000-7e93b172d754?auto=format&fit=crop&w=600&h=750&q=75"
+                  srcset="https://images.unsplash.com/photo-1605763240000-7e93b172d754?auto=format&fit=crop&w=400&h=500&q=75 400w,
+                          https://images.unsplash.com/photo-1605763240000-7e93b172d754?auto=format&fit=crop&w=600&h=750&q=75 600w,
+                          https://images.unsplash.com/photo-1605763240000-7e93b172d754?auto=format&fit=crop&w=900&h=1125&q=75 900w"
+                  sizes="(min-width: 990px) 24vw, 48vw" alt="" width="600" height="750" loading="lazy">
+                <img class="card__img card__img--alt"
+                  src="https://images.unsplash.com/photo-1605763240000-7e93b172d754?auto=format&fit=crop&w=600&h=750&crop=focalpoint&fp-x=.5&fp-y=.55&fp-z=1.8&q=75"
+                  alt="" width="600" height="750" loading="lazy">
+              </a>
+              <button class="quick-add" type="button">
+                <svg class="quick-add__plus" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                <svg class="quick-add__check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span class="quick-add__label">Adicionar</span><span class="sr-only"> Vestido Midi Bordado à sacola</span>
+              </button>
+            </div>
+            <h3 class="card__title"><a href="#">Vestido Midi Bordado</a></h3>
+            <p class="card__price">R$ 389,90</p>
+            <div class="swatches" role="group" aria-label="Cor do Vestido Midi Bordado">
+              <button class="swatch" type="button" style="--swatch:#E39B2E" aria-label="Mostarda" aria-pressed="true"></button>
+              <button class="swatch" type="button" style="--swatch:#F4F0E8" aria-label="Off-white" aria-pressed="false"></button>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__media">
+              <a class="card__photo" href="#" tabindex="-1" aria-hidden="true">
+                <img class="card__img"
+                  src="https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=600&h=750&q=75"
+                  srcset="https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=400&h=500&q=75 400w,
+                          https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=600&h=750&q=75 600w,
+                          https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=900&h=1125&q=75 900w"
+                  sizes="(min-width: 990px) 24vw, 48vw" alt="" width="600" height="750" loading="lazy">
+                <img class="card__img card__img--alt"
+                  src="https://images.unsplash.com/photo-1598554747436-c9293d6a588f?auto=format&fit=crop&w=600&h=750&crop=focalpoint&fp-x=.5&fp-y=.68&fp-z=1.8&q=75"
+                  alt="" width="600" height="750" loading="lazy">
+              </a>
+              <button class="quick-add" type="button">
+                <svg class="quick-add__plus" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+                <svg class="quick-add__check" aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                <span class="quick-add__label">Adicionar</span><span class="sr-only"> Calça Jeans Reta à sacola</span>
+              </button>
+            </div>
+            <h3 class="card__title"><a href="#">Calça Jeans Reta</a></h3>
+            <p class="card__price">R$ 299,90</p>
+            <div class="swatches" role="group" aria-label="Cor da Calça Jeans Reta">
+              <button class="swatch" type="button" style="--swatch:#9DB4CF" aria-label="Jeans claro" aria-pressed="true"></button>
+              <button class="swatch" type="button" style="--swatch:#5E7DA3" aria-label="Jeans médio" aria-pressed="false"></button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="perks" aria-label="Tecidos, modelagem, entrega e trocas">
+      <ul class="page">
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8.3 5.7-14 14-14 0 8.3-5.7 14-14 14z"/><path d="M5 19l8.5-8.5"/></svg>
+          Linho, algodão e seda
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6.5" r="2.5"/><circle cx="6" cy="17.5" r="2.5"/><path d="M8.2 7.8L20 17M8.2 16.2L20 7"/></svg>
+          Modelagem nossa, de mais ninguém
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6.5h11v10h-11z"/><path d="M13.5 9.5h4l3 3.2v3.8h-7"/><circle cx="6.5" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg>
+          Enviamos rápido para todo o Brasil
+        </li>
+        <li>
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h15l-3.5-3.5"/><path d="M20 15H5l3.5 3.5"/></svg>
+          Primeira troca por nossa conta
+        </li>
+      </ul>
+    </section>
+
+    <section class="section look" id="lookbook" aria-labelledby="look-title">
+      <div class="page look__grid">
+        <figure class="look__figure">
+          <img class="look__photo"
+            src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=900&q=75"
+            srcset="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=600&q=75 600w,
+                    https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=900&q=75 900w,
+                    https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=1200&q=75 1200w"
+            sizes="(min-width: 990px) 520px, 100vw"
+            alt="Modelo encostada em uma parede escura, com casaco longo camel sobre blusa e saia midi de tricô oliva e sandálias de tiras"
+            width="900" height="1350" loading="lazy">
+
+          <button class="hotspot" type="button" style="--x:49%;--y:44%" aria-expanded="false" aria-controls="spot-blusa" data-piece="blusa">
+            <span class="sr-only">Blusa de Tricô Oliva</span>
+          </button>
+          <div class="spot-card" id="spot-blusa" hidden>
+            <img src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=120&h=150&crop=focalpoint&fp-x=.49&fp-y=.42&fp-z=4&q=70" alt="" width="60" height="75" loading="lazy">
+            <div>
+              <a class="spot-card__name" href="#">Blusa de Tricô Oliva</a>
+              <p class="spot-card__price">R$ 219,90</p>
+              <button class="spot-card__add" type="button" data-add="Blusa de Tricô Oliva">Adicionar à sacola</button>
+            </div>
+          </div>
+
+          <button class="hotspot" type="button" style="--x:64%;--y:57%" aria-expanded="false" aria-controls="spot-casaco" data-piece="casaco">
+            <span class="sr-only">Casaco Longo Camel</span>
+          </button>
+          <div class="spot-card" id="spot-casaco" hidden>
+            <img src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=120&h=150&crop=focalpoint&fp-x=.62&fp-y=.55&fp-z=3.2&q=70" alt="" width="60" height="75" loading="lazy">
+            <div>
+              <a class="spot-card__name" href="#">Casaco Longo Camel</a>
+              <p class="spot-card__price">R$ 689,90</p>
+              <button class="spot-card__add" type="button" data-add="Casaco Longo Camel">Adicionar à sacola</button>
+            </div>
+          </div>
+
+          <button class="hotspot" type="button" style="--x:50%;--y:76%" aria-expanded="false" aria-controls="spot-saia" data-piece="saia">
+            <span class="sr-only">Saia Midi de Tricô Oliva</span>
+          </button>
+          <div class="spot-card" id="spot-saia" hidden>
+            <img src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=120&h=150&crop=focalpoint&fp-x=.5&fp-y=.75&fp-z=3.6&q=70" alt="" width="60" height="75" loading="lazy">
+            <div>
+              <a class="spot-card__name" href="#">Saia Midi de Tricô Oliva</a>
+              <p class="spot-card__price">R$ 259,90</p>
+              <button class="spot-card__add" type="button" data-add="Saia Midi de Tricô Oliva">Adicionar à sacola</button>
+            </div>
+          </div>
+
+          <button class="hotspot" type="button" style="--x:53%;--y:93%" aria-expanded="false" aria-controls="spot-sandalia" data-piece="sandalia">
+            <span class="sr-only">Sandália de Tiras Nude</span>
+          </button>
+          <div class="spot-card" id="spot-sandalia" hidden>
+            <img src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=120&h=150&crop=focalpoint&fp-x=.53&fp-y=.93&fp-z=5&q=70" alt="" width="60" height="75" loading="lazy">
+            <div>
+              <a class="spot-card__name" href="#">Sandália de Tiras Nude</a>
+              <p class="spot-card__price">R$ 299,90</p>
+              <button class="spot-card__add" type="button" data-add="Sandália de Tiras Nude">Adicionar à sacola</button>
+            </div>
+          </div>
+        </figure>
+
+        <div class="look__copy">
+          <h2 class="h2" id="look-title">O look da foto, peça por peça</h2>
+          <p class="look__text">Cada ponto na foto mostra uma peça. Leve só a que você gostou ou o look inteiro.</p>
+
+          <ul class="look__list">
+            <li data-piece="casaco">
+              <img src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=120&h=150&crop=focalpoint&fp-x=.62&fp-y=.55&fp-z=3.2&q=70" alt="" width="60" height="75" loading="lazy">
+              <span class="look__info">
+                <span class="look__piece">Casaco Longo Camel</span>
+                <span class="look__price">R$ 689,90</span>
+              </span>
+              <button class="look__add" type="button" data-add="Casaco Longo Camel" aria-label="Adicionar Casaco Longo Camel à sacola">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+            </li>
+            <li data-piece="blusa">
+              <img src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=120&h=150&crop=focalpoint&fp-x=.49&fp-y=.42&fp-z=4&q=70" alt="" width="60" height="75" loading="lazy">
+              <span class="look__info">
+                <span class="look__piece">Blusa de Tricô Oliva</span>
+                <span class="look__price">R$ 219,90</span>
+              </span>
+              <button class="look__add" type="button" data-add="Blusa de Tricô Oliva" aria-label="Adicionar Blusa de Tricô Oliva à sacola">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+            </li>
+            <li data-piece="saia">
+              <img src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=120&h=150&crop=focalpoint&fp-x=.5&fp-y=.75&fp-z=3.6&q=70" alt="" width="60" height="75" loading="lazy">
+              <span class="look__info">
+                <span class="look__piece">Saia Midi de Tricô Oliva</span>
+                <span class="look__price">R$ 259,90</span>
+              </span>
+              <button class="look__add" type="button" data-add="Saia Midi de Tricô Oliva" aria-label="Adicionar Saia Midi de Tricô Oliva à sacola">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+            </li>
+            <li data-piece="sandalia">
+              <img src="https://images.unsplash.com/photo-1618244972963-dbee1a7edc95?auto=format&fit=crop&w=120&h=150&crop=focalpoint&fp-x=.53&fp-y=.93&fp-z=5&q=70" alt="" width="60" height="75" loading="lazy">
+              <span class="look__info">
+                <span class="look__piece">Sandália de Tiras Nude</span>
+                <span class="look__price">R$ 299,90</span>
+              </span>
+              <button class="look__add" type="button" data-add="Sandália de Tiras Nude" aria-label="Adicionar Sandália de Tiras Nude à sacola">
+                <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+              </button>
+            </li>
+          </ul>
+
+          <p class="look__total"><span>Look completo</span> <span>R$ 1.469,60</span></p>
+          <button class="btn btn--block" type="button" data-add-look>Adicionar o look à sacola</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TECIDOS ===================== -->
+    <section class="fabric" id="sobre" aria-labelledby="fabric-title">
+      <div class="fabric__media">
+        <img
+          src="https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?auto=format&fit=crop&w=1200&h=1000&q=75"
+          srcset="https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?auto=format&fit=crop&w=800&h=667&q=75 800w,
+                  https://images.unsplash.com/photo-1528458909336-e7a0adfed0a5?auto=format&fit=crop&w=1200&h=1000&q=75 1200w"
+          sizes="(min-width: 900px) 50vw, 100vw"
+          alt="Close-up da trama de um tecido de linho cru" width="1200" height="1000" loading="lazy">
+      </div>
+      <div class="fabric__copy">
+        <h2 class="h2" id="fabric-title">Escolhemos o tecido antes do modelo.</h2>
+        <p>Antes de desenhar qualquer peça, a gente escolhe o tecido. É ele que define se a roupa cai bem e se aguenta o calor de janeiro. Quando o tecido é bom, a peça dura vários verões.</p>
+        <dl class="fabrics">
+          <div>
+            <dt>Linho</dt>
+            <dd>Fresco, amassa de leve e fica mais macio a cada lavagem.</dd>
+          </div>
+          <div>
+            <dt>Algodão egípcio</dt>
+            <dd>O fio é mais longo, então o tecido fica macio e dura mais.</dd>
+          </div>
+          <div>
+            <dt>Seda</dt>
+            <dd>Leve e fresca, cai rente ao corpo sem pesar.</dd>
+          </div>
+        </dl>
+        <a class="btn btn--outline" href="#">Mais sobre os tecidos</a>
+      </div>
+    </section>
+
+    <section class="section reviews" aria-labelledby="reviews-title">
+      <div class="page section-head">
+        <div>
+          <h2 class="h2" id="reviews-title">Quem já está usando</h2>
+          <p class="dev-note">Avaliações de exemplo. Troque pelas avaliações reais antes de publicar.</p>
+        </div>
+        <div class="carousel-nav">
+          <button class="carousel-btn" type="button" data-dir="-1" aria-label="Avaliações anteriores" aria-controls="reviews-track">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="carousel-btn" type="button" data-dir="1" aria-label="Próximas avaliações" aria-controls="reviews-track">
+            <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+
+      <ul class="reviews__track" id="reviews-track" tabindex="0" aria-label="Avaliações de clientes">
+        <li class="review">
+          <img src="https://images.unsplash.com/photo-1503185912284-5271ff81b9a8?auto=format&fit=crop&w=520&h=650&q=70" alt="Cliente de chapéu de palha e blusa listrada ombro a ombro" width="520" height="650" loading="lazy">
+          <p class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg></p>
+          <blockquote>“Tecido fresquinho de verdade. Usei no sol do meio-dia e não senti calor.”</blockquote>
+          <p class="review__who"><strong>Camila R.</strong> · Florianópolis</p>
+        </li>
+        <li class="review">
+          <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=520&h=650&q=70" alt="Cliente de blusa amarela caminhando em uma trilha ensolarada" width="520" height="650" loading="lazy">
+          <p class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg></p>
+          <blockquote>“O caimento é lindo e amassa bem menos do que eu esperava de um linho.”</blockquote>
+          <p class="review__who"><strong>Juliana M.</strong> · Recife</p>
+        </li>
+        <li class="review">
+          <img src="https://images.unsplash.com/photo-1488716820095-cbe80883c496?auto=format&fit=crop&w=520&h=650&q=70" alt="Cliente de blusa listrada e calça branca à beira de um lago" width="520" height="650" loading="lazy">
+          <p class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg></p>
+          <blockquote>“Pedi meu tamanho de sempre e serviu certinho. O guia de medidas ajuda muito.”</blockquote>
+          <p class="review__who"><strong>Ana Paula S.</strong> · Belo Horizonte</p>
+        </li>
+        <li class="review">
+          <img src="https://images.unsplash.com/photo-1525134479668-1bee5c7c6845?auto=format&fit=crop&w=520&h=650&q=70" alt="Cliente sorrindo com jaqueta jeans em um campo ao fim da tarde" width="520" height="650" loading="lazy">
+          <p class="stars" role="img" aria-label="4 de 5 estrelas"><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg class="is-empty" viewBox="0 0 24 24"><use href="#star"/></svg></p>
+          <blockquote>“Chegou bem embalado e antes do prazo. Já estou de olho na próxima peça.”</blockquote>
+          <p class="review__who"><strong>Bruna T.</strong> · Curitiba</p>
+        </li>
+        <li class="review">
+          <img src="https://images.unsplash.com/photo-1511130558090-00af810c21b1?auto=format&fit=crop&w=520&h=650&q=70" alt="Cliente de vestido floral posando em frente a uma parede clara" width="520" height="650" loading="lazy">
+          <p class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg></p>
+          <blockquote>“Usei o vestido num casamento de dia e fiquei confortável a festa inteira.”</blockquote>
+          <p class="review__who"><strong>Larissa F.</strong> · Porto Alegre</p>
+        </li>
+        <li class="review">
+          <img src="https://images.unsplash.com/photo-1514315384763-ba401779410f?auto=format&fit=crop&w=520&h=650&q=70" alt="Cliente sentada sobre pedras com vista para o mar" width="520" height="650" loading="lazy">
+          <p class="stars" role="img" aria-label="5 de 5 estrelas"><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg><svg viewBox="0 0 24 24"><use href="#star"/></svg></p>
+          <blockquote>“Precisei trocar o tamanho e foi simples. A primeira troca saiu sem custo.”</blockquote>
+          <p class="review__who"><strong>Renata C.</strong> · Salvador</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section club" id="clube" aria-labelledby="club-title">
+      <div class="page club__inner">
+        <h2 class="h2" id="club-title">10% off na primeira compra</h2>
+        <p class="club__text">Deixe seu e-mail ou WhatsApp que a gente manda o cupom. Também avisamos quando chega coleção nova.</p>
+
+        <form class="club__form" novalidate>
+          <fieldset class="channel">
+            <legend class="sr-only">Como você quer receber o cupom?</legend>
+            <label><input type="radio" name="channel" value="email" checked><span>E-mail</span></label>
+            <label><input type="radio" name="channel" value="whatsapp"><span>WhatsApp</span></label>
+          </fieldset>
+          <label class="field__label" for="club-input">Seu e-mail</label>
+          <div class="field__row">
+            <input class="field__input" id="club-input" name="contato" type="email" inputmode="email" autocomplete="email" placeholder="nome@email.com" aria-describedby="club-msg" required>
+            <button class="btn" type="submit">Quero meu cupom</button>
+          </div>
+          <p class="form-msg" id="club-msg" aria-live="polite"></p>
+          <p class="club__legal">Ao se cadastrar, você aceita receber mensagens da Malva+. Dá para sair da lista quando quiser.</p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="page">
+      <div class="footer__cols">
+        <div class="footer__brand">
+          <p class="logo">Malva+</p>
+          <p>Roupa feminina de linho, algodão e seda, feita para o calor.</p>
+        </div>
+        <div>
+          <h2 class="footer__h">Comprar</h2>
+          <ul>
+            <li><a href="#">Novidades</a></li>
+            <li><a href="#">Vestidos</a></li>
+            <li><a href="#">Blusas e camisas</a></li>
+            <li><a href="#">Calças e saias</a></li>
+            <li><a href="#">Acessórios</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__h">Ajuda</h2>
+          <ul>
+            <li><a href="#">Trocas e devoluções</a></li>
+            <li><a href="#">Guia de tamanhos</a></li>
+            <li><a href="#">Prazos de entrega</a></li>
+            <li><a href="#">Fale com a gente</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer__h">Malva+</h2>
+          <ul>
+            <li><a href="#sobre">Sobre nós</a></li>
+            <li><a href="#">Nossos tecidos</a></li>
+            <li><a href="#lookbook">Lookbook</a></li>
+            <li><a href="#clube">Clube Malva+</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Malva+</p>
+        <ul class="payments" aria-label="Formas de pagamento">
+          <li>Pix</li>
+          <li>Visa</li>
+          <li>Mastercard</li>
+          <li>Elo</li>
+          <li>Boleto</li>
+        </ul>
+        <ul class="social" aria-label="Malva+ nas redes">
+          <li>
+            <a href="#" aria-label="Instagram">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor" stroke="none"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Pinterest">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M11.2 9.8l-2.4 10.4"/><path d="M9.6 14.2c.5 1 1.4 1.5 2.5 1.5 2.1 0 3.7-2 3.7-4.4 0-2.3-1.8-3.9-4-3.9-2.6 0-4.3 1.8-4.3 4 0 .8.3 1.6.8 2"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="TikTok">
+              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v12.2a3.9 3.9 0 1 1-3.9-3.9"/><path d="M14 3c.4 3 2.6 5.1 5.6 5.3"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="star" viewBox="0 0 24 24"><path d="M12 3.6l2.5 5.2 5.7.8-4.1 4 1 5.7L12 16.6l-5.1 2.7 1-5.7-4.1-4 5.7-.8z" stroke-linejoin="round"/></symbol>
+  </svg>
+</body>
+</html>
